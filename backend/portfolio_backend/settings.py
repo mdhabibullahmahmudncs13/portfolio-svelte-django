@@ -134,6 +134,10 @@ CORS_ALLOWED_ORIGINS = config(
     default='http://localhost:5173,http://127.0.0.1:5173'
 ).split(',')
 
+# Allow all origins in development (for local testing)
+# NOTE: This should be disabled in production!
+CORS_ALLOW_ALL_ORIGINS = DEBUG
+
 CORS_ALLOW_CREDENTIALS = True
 
 # Security settings for production

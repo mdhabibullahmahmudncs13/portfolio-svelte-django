@@ -26,11 +26,11 @@
  * ```
  */
 declare module '$env/static/private' {
-	export const GJS_DEBUG_TOPICS: string;
 	export const PYTHON_BASIC_REPL: string;
-	export const LESSOPEN: string;
+	export const POWERSHELL_TELEMETRY_OPTOUT: string;
 	export const USER: string;
 	export const npm_config_user_agent: string;
+	export const DOTNET_CLI_TELEMETRY_OPTOUT: string;
 	export const XDG_SESSION_TYPE: string;
 	export const GIT_ASKPASS: string;
 	export const npm_node_execpath: string;
@@ -46,7 +46,6 @@ declare module '$env/static/private' {
 	export const NVM_INC: string;
 	export const GIO_LAUNCHED_DESKTOP_FILE: string;
 	export const npm_package_engines_node: string;
-	export const GNOME_SHELL_SESSION_MODE: string;
 	export const GTK_MODULES: string;
 	export const VSCODE_GIT_ASKPASS_MAIN: string;
 	export const VSCODE_GIT_ASKPASS_NODE: string;
@@ -54,6 +53,7 @@ declare module '$env/static/private' {
 	export const npm_config_userconfig: string;
 	export const npm_config_local_prefix: string;
 	export const PYDEVD_DISABLE_FILE_VALIDATION: string;
+	export const DBUS_STARTER_BUS_TYPE: string;
 	export const SYSTEMD_EXEC_PID: string;
 	export const BUNDLED_DEBUGPY_PATH: string;
 	export const VSCODE_PYTHON_AUTOACTIVATE_GUARD: string;
@@ -61,13 +61,14 @@ declare module '$env/static/private' {
 	export const COLORTERM: string;
 	export const GIO_LAUNCHED_DESKTOP_FILE_PID: string;
 	export const COLOR: string;
+	export const COMMAND_NOT_FOUND_INSTALL_PROMPT: string;
 	export const NVM_DIR: string;
-	export const GTK_IM_MODULE: string;
 	export const LOGNAME: string;
 	export const JOURNAL_STREAM: string;
 	export const _: string;
 	export const npm_config_prefix: string;
 	export const npm_config_npm_version: string;
+	export const MEMORY_PRESSURE_WATCH: string;
 	export const XDG_SESSION_CLASS: string;
 	export const USERNAME: string;
 	export const TERM: string;
@@ -78,7 +79,9 @@ declare module '$env/static/private' {
 	export const npm_config_node_gyp: string;
 	export const PATH: string;
 	export const SESSION_MANAGER: string;
+	export const GDM_LANG: string;
 	export const INVOCATION_ID: string;
+	export const GTK3_MODULES: string;
 	export const NODE: string;
 	export const npm_package_name: string;
 	export const XDG_MENU_PREFIX: string;
@@ -86,6 +89,7 @@ declare module '$env/static/private' {
 	export const GDK_BACKEND: string;
 	export const DISPLAY: string;
 	export const VSCODE_DEBUGPY_ADAPTER_ENDPOINTS: string;
+	export const POWERSHELL_UPDATECHECK: string;
 	export const LANG: string;
 	export const XDG_CURRENT_DESKTOP: string;
 	export const PYTHONSTARTUP: string;
@@ -96,27 +100,25 @@ declare module '$env/static/private' {
 	export const VSCODE_GIT_IPC_HANDLE: string;
 	export const TERM_PROGRAM: string;
 	export const npm_lifecycle_script: string;
-	export const SSH_AGENT_LAUNCHER: string;
 	export const SSH_AUTH_SOCK: string;
 	export const SHELL: string;
 	export const npm_package_version: string;
 	export const npm_lifecycle_event: string;
 	export const QT_ACCESSIBILITY: string;
 	export const GDMSESSION: string;
-	export const LESSCLOSE: string;
 	export const GPG_AGENT_INFO: string;
-	export const GJS_DEBUG_OUTPUT: string;
 	export const VSCODE_GIT_ASKPASS_EXTRA_ARGS: string;
 	export const QT_IM_MODULE: string;
 	export const npm_config_globalconfig: string;
 	export const npm_config_init_module: string;
 	export const PWD: string;
 	export const npm_execpath: string;
-	export const XDG_CONFIG_DIRS: string;
 	export const NVM_CD_FLAGS: string;
+	export const DBUS_STARTER_ADDRESS: string;
 	export const XDG_DATA_DIRS: string;
 	export const npm_config_global_prefix: string;
 	export const npm_command: string;
+	export const MEMORY_PRESSURE_WRITE: string;
 	export const INIT_CWD: string;
 	export const EDITOR: string;
 	export const NODE_ENV: string;
@@ -149,11 +151,11 @@ declare module '$env/static/public' {
  */
 declare module '$env/dynamic/private' {
 	export const env: {
-		GJS_DEBUG_TOPICS: string;
 		PYTHON_BASIC_REPL: string;
-		LESSOPEN: string;
+		POWERSHELL_TELEMETRY_OPTOUT: string;
 		USER: string;
 		npm_config_user_agent: string;
+		DOTNET_CLI_TELEMETRY_OPTOUT: string;
 		XDG_SESSION_TYPE: string;
 		GIT_ASKPASS: string;
 		npm_node_execpath: string;
@@ -169,7 +171,6 @@ declare module '$env/dynamic/private' {
 		NVM_INC: string;
 		GIO_LAUNCHED_DESKTOP_FILE: string;
 		npm_package_engines_node: string;
-		GNOME_SHELL_SESSION_MODE: string;
 		GTK_MODULES: string;
 		VSCODE_GIT_ASKPASS_MAIN: string;
 		VSCODE_GIT_ASKPASS_NODE: string;
@@ -177,6 +178,7 @@ declare module '$env/dynamic/private' {
 		npm_config_userconfig: string;
 		npm_config_local_prefix: string;
 		PYDEVD_DISABLE_FILE_VALIDATION: string;
+		DBUS_STARTER_BUS_TYPE: string;
 		SYSTEMD_EXEC_PID: string;
 		BUNDLED_DEBUGPY_PATH: string;
 		VSCODE_PYTHON_AUTOACTIVATE_GUARD: string;
@@ -184,13 +186,14 @@ declare module '$env/dynamic/private' {
 		COLORTERM: string;
 		GIO_LAUNCHED_DESKTOP_FILE_PID: string;
 		COLOR: string;
+		COMMAND_NOT_FOUND_INSTALL_PROMPT: string;
 		NVM_DIR: string;
-		GTK_IM_MODULE: string;
 		LOGNAME: string;
 		JOURNAL_STREAM: string;
 		_: string;
 		npm_config_prefix: string;
 		npm_config_npm_version: string;
+		MEMORY_PRESSURE_WATCH: string;
 		XDG_SESSION_CLASS: string;
 		USERNAME: string;
 		TERM: string;
@@ -201,7 +204,9 @@ declare module '$env/dynamic/private' {
 		npm_config_node_gyp: string;
 		PATH: string;
 		SESSION_MANAGER: string;
+		GDM_LANG: string;
 		INVOCATION_ID: string;
+		GTK3_MODULES: string;
 		NODE: string;
 		npm_package_name: string;
 		XDG_MENU_PREFIX: string;
@@ -209,6 +214,7 @@ declare module '$env/dynamic/private' {
 		GDK_BACKEND: string;
 		DISPLAY: string;
 		VSCODE_DEBUGPY_ADAPTER_ENDPOINTS: string;
+		POWERSHELL_UPDATECHECK: string;
 		LANG: string;
 		XDG_CURRENT_DESKTOP: string;
 		PYTHONSTARTUP: string;
@@ -219,27 +225,25 @@ declare module '$env/dynamic/private' {
 		VSCODE_GIT_IPC_HANDLE: string;
 		TERM_PROGRAM: string;
 		npm_lifecycle_script: string;
-		SSH_AGENT_LAUNCHER: string;
 		SSH_AUTH_SOCK: string;
 		SHELL: string;
 		npm_package_version: string;
 		npm_lifecycle_event: string;
 		QT_ACCESSIBILITY: string;
 		GDMSESSION: string;
-		LESSCLOSE: string;
 		GPG_AGENT_INFO: string;
-		GJS_DEBUG_OUTPUT: string;
 		VSCODE_GIT_ASKPASS_EXTRA_ARGS: string;
 		QT_IM_MODULE: string;
 		npm_config_globalconfig: string;
 		npm_config_init_module: string;
 		PWD: string;
 		npm_execpath: string;
-		XDG_CONFIG_DIRS: string;
 		NVM_CD_FLAGS: string;
+		DBUS_STARTER_ADDRESS: string;
 		XDG_DATA_DIRS: string;
 		npm_config_global_prefix: string;
 		npm_command: string;
+		MEMORY_PRESSURE_WRITE: string;
 		INIT_CWD: string;
 		EDITOR: string;
 		NODE_ENV: string;
