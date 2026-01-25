@@ -1,0 +1,171 @@
+================================================================================
+                           CURRICULUM VITAE
+================================================================================
+
+PERSONAL INFORMATION
+================================================================================
+Name:           MD HABIBULLAH MAHMUD
+Email:          mdhabibullahmahmudncs13@gmail.com
+Phone:          01329433091
+Availability:   Open to freelance
+GitHub:         https://github.com/mdhabibullahmahmudncs13/
+LinkedIn:       https://www.linkedin.com/in/md-habibullah-mahmud-2423841a5/
+HackerRank:     https://www.hackerrank.com/profile/mdhabibullahmah1
+
+PROFESSIONAL SUMMARY
+================================================================================
+Versatile Tech Expert | Full-stack Developer | Cyber Security | Python
+
+I specialize in Python, Django, JavaScript, and React.js. My curiosity extends 
+into DevOps, where I explore automation and continuous improvement. Driven by 
+learning and collaboration, I'm always eager to create something exceptional.
+
+TECHNICAL SKILLS
+================================================================================
+
+Programming Languages:
+• C                    • C++                  • Python
+• Java                 • Bash
+
+Frameworks & Libraries:
+• Django               • React                • Next.js
+• Svelte               • Tailwind CSS
+
+Development Tools:
+• VS Code              • Vim                  • PyCharm
+• WebStorm             • Git                  • GitHub
+• MongoDB              • SQL                  • Docker
+
+Platforms:
+• Linux                • Appwrite
+
+FEATURED PROJECTS
+================================================================================
+
+1. ShikkhaSathi - AI-Powered Learning Platform for Bangladesh
+   Category: AI
+   Description: Adaptive Learning Platform with Multi-Stakeholder Support
+   
+   ShikkhaSathi is an AI-powered adaptive learning platform specifically 
+   designed for Bangladesh students (Grades 6-12). The platform provides 
+   personalized education experiences with comprehensive dashboards for 
+   students, teachers, and parents, featuring offline-first design and 
+   gamified learning.
+   
+   Technologies: React 18, TypeScript, FastAPI, Python, Ollama, ChromaDB,
+   PostgreSQL, MongoDB, Redis, Docker, WebSocket, WebRTC
+   
+   Demo: https://www.youtube.com/watch?v=Y7BEiw0ZTzA
+   GitHub: https://github.com/mdhabibullahmahmudncs13/ShikkhaSathi
+
+2. Dig The Data 3.0 - Education Exam System
+   Category: Web Development
+   Description: Event And Exam Management System designed for educational or 
+   competitive environments, such as university departments, hackathons, or 
+   online quiz competitions. It allows teams to participate in quizzes, answer 
+   questions, request hints, and track their scores.
+   
+   Technologies: Django
+   GitHub: https://github.com/mdhabibullahmahmudncs13/digthedata
+
+3. NCC Cyber Workshop 2025 Website
+   Category: Web Development
+   Description: The NCC Cyber Workshop 2025 website is a cutting-edge, 
+   full-stack web application built for Niter Computer Club's cybersecurity 
+   workshop. Developed with Next.js 14, TypeScript, and Tailwind CSS, it 
+   features a striking dark-themed UI with neon cybersecurity aesthetics. 
+   The platform offers comprehensive functionality including secure user 
+   authentication via Appwrite, workshop registration management, integrated 
+   mobile payment processing (bKash/Nagad), and a robust admin dashboard.
+   
+   Technologies: Next.js 14, React 18, TypeScript, Tailwind CSS, Appwrite
+   Demo: https://ncc-cyber-workshop-website-glhanepfu.vercel.app/
+   GitHub: https://github.com/mdhabibullahmahmudncs13/NCC-Cyber-Workshop-website/
+
+4. Email Template Generator by Xenon
+   Category: Web Development
+   Description: A React and Tailwind CSS web application for generating 
+   professional email templates. It allows users to create, customize, and 
+   visually design business emails before exporting the final HTML code for 
+   immediate use in their campaigns.
+   
+   Technologies: React 18.2.0, JavaScript, Tailwind CSS 3.3.0
+   Demo: https://email-template-by-xenon.netlify.app/
+   GitHub: https://github.com/mdhabibullahmahmudncs13/Email-Temaplate-by-xenon
+
+ACHIEVEMENTS & AWARDS
+================================================================================
+
+• National AI Build-a-thon Finalist | Top 22 of 400+ Teams
+  MillionX Bangladesh (January 2026)
+
+• National Finalist – Innovation World Cup Bangladesh 2026
+  Dreams of Bangladesh (DoB) in partnership with MIICA Malaysia (November 2025)
+
+• Top 50 Finalist - Micro-Ops Hackathon | CUET CSE Fest 2025
+  CUET CSE Fest 2025 (December 2025)
+
+• GALACTIC PROBLEM SOLVER
+  NASA International Space Apps Challenge (December 2025)
+
+• 10th Position IN NEOFETCH HACKATHON
+  MIST Innovation Club (March 2025)
+
+PROFESSIONAL CERTIFICATIONS
+================================================================================
+
+• Certified Red Team Operations Management (CRTOM)
+  RED TEAM LEADERS (January 2026)
+  Credential ID: bb2b46a36f58e266
+  Verify: https://courses.redteamleaders.com/exam-completion/bb2b46a36f58e266
+
+• Certified Cybersecurity Educator Professional (CCEP)
+  RED TEAM LEADERS (December 2025)
+  Credential ID: 0cf86ef4f3db102f
+  Verify: https://courses.redteamleaders.com/exam-completion/0cf86ef4f3db102f
+
+• Software Engineer Certificate
+  HackerRank (November 2025)
+
+• The Fullstack Developer Path
+  Scrimba (June 2025)
+  Verify: https://scrimba.com/@mdhabibullahmahmudncs13:certs;cert23wfboWopMpfNhH7ZFubft4HQT58yibNDeEhQGR2Ydx8C1o6
+
+• The AI Engineer Path
+  Scrimba (June 2025)
+  Verify: https://scrimba.com/@mdhabibullahmahmudncs13:certs;cert2JbLs3qgAyYipvJ3xHQgEGp2oeYLay9z2ksDUv
+
+PARTICIPATION & LEADERSHIP
+================================================================================
+
+• Campus Ambassador - Innoverse Bangladesh 2025
+  WhiteBoard Initiatives (November 2025)
+
+• Club Representative - Robolution 2025
+  MIST Robotics Club (November 2025)
+
+CORE COMPETENCIES
+================================================================================
+
+• Full-Stack Web Development (Django, React, Next.js)
+• AI/ML Integration (Ollama, ChromaDB, RAG Systems)
+• Cybersecurity (Red Team Operations, Security Education)
+• Database Management (PostgreSQL, MongoDB, SQLite)
+• DevOps & Containerization (Docker, Docker Compose)
+• Real-time Communication (WebSocket, WebRTC)
+• Progressive Web Applications (PWA)
+• API Development & Integration
+• Version Control & Collaboration (Git, GitHub)
+• Problem Solving & Algorithm Design
+
+LANGUAGES
+================================================================================
+• English (Fluent)
+• Bangla (Native)
+
+================================================================================
+                        End of Curriculum Vitae
+================================================================================
+
+Generated from backend API data on January 24, 2026
+Portfolio Website: https://habib29far.pythonanywhere.com/
