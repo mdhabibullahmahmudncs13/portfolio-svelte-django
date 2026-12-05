@@ -8,7 +8,7 @@
     "preview": "vite preview"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "devDependencies": {
     "@sveltejs/adapter-auto": "^3.0.0",
