@@ -176,7 +176,18 @@
       <h3>SKILLS &amp;<em>EXPERTISE</em></h3>
       <ul class="bars">
         {#each shownSkills as s}
-          <li><span>{s.name}</span><i></i><small>{s.category}</small></li>
+          <li>
+            <span class="skill-label">
+              {#if s.icon_image}
+                <img class="skill-icon" src={getMediaUrl(s.icon_image)} alt="" loading="lazy" />
+              {:else if s.icon}
+                <span class="skill-emoji" aria-hidden="true">{s.icon}</span>
+              {/if}
+              <span class="skill-name">{s.name}</span>
+            </span>
+            <i></i>
+            <small>{s.category}</small>
+          </li>
         {/each}
       </ul>
       {#if skills.length > 6}
@@ -203,9 +214,16 @@
       <div class="cards">
         {#each shownCerts as c}
           <svelte:element this={c.credential_url ? 'a' : 'div'} class="card" href={c.credential_url || undefined} target="_blank" rel="noreferrer">
-            <b>“</b><p>{c.name}</p>
+            {#if c.image_url}
+              <div class="card-media">
+                <img src={getMediaUrl(c.image_url)} alt={c.name} loading="lazy" />
+              </div>
+            {/if}
+            <div class="card-body">
+              <b>“</b><p>{c.name}</p>
+            </div>
             <footer>
-              {#if c.image_url}<img src={getMediaUrl(c.image_url)} alt="" loading="lazy" />{:else}<i>★</i>{/if}
+              <i>★</i>
               <div><strong>{c.issuer}</strong><span>{year(c.issue_date)}</span></div>
             </footer>
           </svelte:element>
